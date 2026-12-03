@@ -1,8 +1,8 @@
 CREATE TABLE Student(
   sl INT,
   name VARCHAR(50),
-  roll.no INT,
-  course VARCHAR,
+  rollno INT,
+  course VARCHAR(50),
   percentage INT
   );
 INSERT INTO Student VALUES(1,"Teja",4214,"B.Tech",90);
